@@ -1,0 +1,45 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "projectName": {
+      "value": "tauron-td"
+    },
+    "environment": {
+      "value": "dev"
+    },
+    "location": {
+      "value": "westeurope"
+    },
+    "vnetAddressSpace": {
+      "value": "10.0.0.0/16"
+    },
+    "vmSubnetAddressPrefix": {
+      "value": "10.0.1.0/24"
+    },
+    "privateEndpointSubnetAddressPrefix": {
+      "value": "10.0.2.0/24"
+    },
+    "vmSize": {
+      "value": "Standard_D2s_v3"
+    },
+    "vmAdminUsername": {
+      "value": "azureuser"
+    },
+    "vmSshPublicKey": {
+      "value": "ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAACAQC... your-ssh-key"
+    },
+    "vmOsDiskSizeGB": {
+      "value": 128
+    },
+    "allowedSshSource": {
+      "value": "*"
+    },
+    "aiFoundrySku": {
+      "value": "S0"
+    },
+    "bingSearchSku": {
+      "value": "S1"
+    }
+  }
+}

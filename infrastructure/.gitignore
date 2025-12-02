@@ -1,0 +1,20 @@
+# Ignore compiled ARM templates
+*.json
+!*.bicepparam.example.json
+
+# Ignore local parameters file (may contain secrets)
+# main.parameters.json should NOT be committed
+
+# Terraform (if any)
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
